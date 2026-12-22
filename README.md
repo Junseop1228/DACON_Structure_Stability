@@ -1,3 +1,22 @@
+> [!NOTE]
+> **About this fork — Junseop Kim's contribution**
+>
+> **DACON Structure Stability Physical Reasoning AI Competition, 2026** · Team of 5 · **Role: Team lead**
+>
+> | | |
+> |---|---|
+> | Task | Predict whether a stacked-block structure is stable from front and top images (scored by LogLoss) |
+> | Core difficulty | Domain shift — training images were shot in fixed lab conditions, test images in randomized environments |
+> | Result | **Public LogLoss 1.672 → 0.033** over the competition |
+>
+> - Led the team and ran the experiment track: normalization, dev-split strategy, seed stability checks, seed ensembling and temperature scaling.
+> - Integrated teammates' physics features and kept only those that SHAP showed to be useful.
+> - Chose the validation set that matched the test domain instead of trusting train-set cross-validation, which only reflected lab conditions.
+>
+> The original team documentation (Korean) follows below.
+
+---
+
 # DACON Structure Stability Pipeline
 
 데이콘 "구조물 안정성 물리 추론 AI 경진대회" 모델 파이프라인.
